@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "headline": "지금 신청할 수 있는 정부지원금·지원사업",
   "disclaimer": "본 정보는 보조금24·기업마당 등재 기준이며, 일부 지자체 사업은 등재 지연으로 누락될 수 있습니다. 신청 전 반드시 원문에서 자격요건과 신청기간을 확인하세요.",
   "items": [
@@ -244,36 +244,6 @@
       "source": "보조금24"
     },
     {
-      "id": "PBLN_000000000128346",
-      "name": "2027 미국 라스베이거스 국제방송장비전시회(NAB 2027) 한국관 참가기업 모집",
-      "region": "전국",
-      "agency": "KOTRA",
-      "category": "수출",
-      "target": "방송장비 중소기업",
-      "apply_start": "2026-10-20",
-      "apply_end": "2026-12-16",
-      "always": false,
-      "audience": "기업",
-      "summary": "NAB 2027 한국관 부스임차·장치비 70% 이내와 운송비 1CBM 편도 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128346",
-      "source": "기업마당"
-    },
-    {
-      "id": "PBLN_000000000128360",
-      "name": "2026년 2차 수출새싹기업 수출물류비 지원",
-      "region": "전북",
-      "agency": "전북테크노파크",
-      "category": "수출",
-      "target": "전북 수출실적 중소기업",
-      "apply_start": "2026-12-10",
-      "apply_end": "2026-12-16",
-      "always": false,
-      "audience": "기업",
-      "summary": "올해 수출신고 건의 해상·항공 운송료 등 물류비를 기업당 최대 500만원 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128360",
-      "source": "기업마당"
-    },
-    {
       "id": "PBLN_000000000128342",
       "name": "2026년 2차 수출기업 해외 규격 인증 지원 추가 모집",
       "region": "경북",
@@ -362,44 +332,47 @@
       "summary": "CBE 한국관 부스임차·장치비 50% 이내와 운송비·디렉토리 제작비 지원",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128299",
       "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128076",
+      "name": "KDB NextONE 부산 6기 모집",
+      "region": "부산",
+      "agency": "한국산업은행",
+      "category": "창업",
+      "target": "창업 7년 이내 법인 스타트업",
+      "apply_start": "2026-11-16",
+      "apply_end": "2026-12-18",
+      "always": false,
+      "audience": "기업",
+      "summary": "동남권 스타트업에 직접투자·투자유치·사업연계·해외진출·멘토링 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128076",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128261",
+      "name": "4극3특 시제품 제작 및 국내외 BM 고도화 지원",
+      "region": "전북",
+      "agency": "캠틱종합기술원",
+      "category": "기술",
+      "target": "전북 소재 중소·중견기업",
+      "apply_start": "2026-12-02",
+      "apply_end": "2026-12-18",
+      "always": false,
+      "audience": "기업",
+      "summary": "시제품 제작과 BM 고도화, 후속 연계를 기업당 최대 3,000만원 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128261",
+      "source": "기업마당"
     }
   ],
   "notice": {
-    "date": "2026-12-16",
-    "total": 12,
+    "date": "2026-12-17",
+    "total": 11,
     "items": [
-      {
-        "id": "PBLN_000000000127965",
-        "name": "청년창업가 정주여건 지원",
-        "audience": "청년",
-        "dday": "D-1",
-        "status": "접수중",
-        "apply_end": "2026-12-17",
-        "summary": "주거 임대료 월 최대 25만원, 사업장 임대료 월 최대 50만원을 10개월 지원"
-      },
-      {
-        "id": "PBLN_000000000128342",
-        "name": "2026년 2차 수출기업 해외 규격 인증 지원 추가 모집",
-        "audience": "기업",
-        "dday": "D-1",
-        "status": "접수중",
-        "apply_end": "2026-12-17",
-        "summary": "해외인증 취득·갱신 인증비·시험비·컨설팅비를 기업당 최대 400만원 지원"
-      },
-      {
-        "id": "PBLN_000000000128334",
-        "name": "2026년 지역기업 기술로드맵 수립 지원사업",
-        "audience": "기업",
-        "dday": "D-1",
-        "status": "접수중",
-        "apply_end": "2026-12-17",
-        "summary": "전문가 매칭으로 기업별 기술로드맵·사업화 전략을 수립하고 후속 R&D 연계"
-      },
       {
         "id": "PBLN_000000000126978",
         "name": "2026년 4분기 청년 소상공인 창업응원금",
         "audience": "청년",
-        "dday": "D-2",
+        "dday": "D-1",
         "status": "접수중",
         "apply_end": "2026-12-18",
         "summary": "도내 청년 소상공인에게 창업응원금 30만원 선착순 지급과 역량강화 교육"
@@ -408,13 +381,40 @@
         "id": "PBLN_000000000128225",
         "name": "2027년 청년어촌정착지원사업",
         "audience": "청년",
-        "dday": "D-2",
+        "dday": "D-1",
         "status": "접수중",
         "apply_end": "2026-12-18",
         "summary": "청년어업인에게 경력에 따라 월 90만~110만원 정착지원금 지급"
+      },
+      {
+        "id": "PBLN_000000000128184",
+        "name": "2027년 청년창업농 맞춤형 지원사업",
+        "audience": "청년",
+        "dday": "D-1",
+        "status": "접수중",
+        "apply_end": "2026-12-18",
+        "summary": "시설농업 최대 6억원 등 청년농 창업 사업비의 50% 지원"
+      },
+      {
+        "id": "PBLN_000000000128295",
+        "name": "2026년 소상공인 온라인쇼핑몰 판매지원 추가 모집",
+        "audience": "기업",
+        "dday": "D-1",
+        "status": "접수중",
+        "apply_end": "2026-12-18",
+        "summary": "온라인쇼핑몰과 1대1 매칭해 단독딜 구좌에 소상공인 제품 노출 지원"
+      },
+      {
+        "id": "PBLN_000000000128294",
+        "name": "2026년 라이브커머스 제작·운영지원 추가 모집",
+        "audience": "기업",
+        "dday": "D-1",
+        "status": "접수중",
+        "apply_end": "2026-12-18",
+        "summary": "플랫폼 협업 라이브커머스 방송 기획·송출·판매 전 과정 지원"
       }
     ],
-    "rest": 7,
-    "link": "https://blog9.josephpark64.com/?utm_source=threads#item-PBLN_000000000127965"
+    "rest": 6,
+    "link": "https://blog9.josephpark64.com/?utm_source=threads#item-PBLN_000000000126978"
   }
 }
