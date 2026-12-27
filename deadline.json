@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "headline": "지금 신청할 수 있는 정부지원금·지원사업",
   "disclaimer": "본 정보는 보조금24·기업마당 등재 기준이며, 일부 지자체 사업은 등재 지연으로 누락될 수 있습니다. 신청 전 반드시 원문에서 자격요건과 신청기간을 확인하세요.",
   "items": [
@@ -124,21 +124,6 @@
       "source": "보조금24"
     },
     {
-      "id": "PBLN_000000000128224",
-      "name": "2026년 청년창업점포 지원사업",
-      "region": "울산",
-      "agency": "울산 남구",
-      "category": "일자리",
-      "target": "19~39세 예비·초기 창업자",
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-24",
-      "always": false,
-      "audience": "청년",
-      "summary": "점포 임차료 50%(월 최대 80만원, 12개월)와 컨설팅·마케팅비 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128224",
-      "source": "기업마당"
-    },
-    {
       "id": "PBLN_000000000128490",
       "name": "노원구 청년가게 2호점·16호점 카페 청년창업자 모집",
       "region": "서울",
@@ -166,6 +151,21 @@
       "audience": "청년",
       "summary": "원도심 청년창업에 팀당 최대 3천만원 이내 홍보·재료·인테리어·장비비 지원",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128537",
+      "name": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집",
+      "region": "서울",
+      "agency": "서울 서대문구",
+      "category": "일자리",
+      "target": "19~39세 청년 창업가",
+      "apply_start": "2026-12-23",
+      "apply_end": "2027-01-18",
+      "always": false,
+      "audience": "청년",
+      "summary": "독립점포 임대(사용료 70% 감면)와 마케팅·위생·세무 교육, 메뉴개발 컨설팅 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128537",
       "source": "기업마당"
     },
     {
@@ -244,96 +244,6 @@
       "source": "기업마당"
     },
     {
-      "id": "PBLN_000000000128412",
-      "name": "부천시 2027년 SXSW Expo 참가기업 모집",
-      "region": "경기",
-      "agency": "부천산업진흥원",
-      "category": "수출",
-      "target": "부천 소재 AI·XR 등 중소기업",
-      "apply_start": "2026-12-14",
-      "apply_end": "2026-12-24",
-      "always": false,
-      "audience": "기업",
-      "summary": "미국 SXSW 참가 부스임차·홍보물 제작비 90%와 통역·현지교통·운송료 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128412",
-      "source": "기업마당"
-    },
-    {
-      "id": "PBLN_000000000128311",
-      "name": "2027년 인천시·한국생산기술연구원 반도체 R&D 협력지원사업",
-      "region": "인천",
-      "agency": "인천시·한국생산기술연구원",
-      "category": "기술",
-      "target": "인천 소재 반도체 중소·중견기업",
-      "apply_start": "2026-12-08",
-      "apply_end": "2026-12-24",
-      "always": false,
-      "audience": "기업",
-      "summary": "반도체 후공정 핵심기술 공동개발과 현장 적용·확산 R&D 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128311",
-      "source": "기업마당"
-    },
-    {
-      "id": "PBLN_000000000128206",
-      "name": "2026년 AX 수준진단·컨설팅 수요기업 수시 모집",
-      "region": "충북",
-      "agency": "충북테크노파크",
-      "category": "기술",
-      "target": "충북 소재 제조기업",
-      "apply_start": "2026-11-30",
-      "apply_end": "2026-12-25",
-      "always": false,
-      "audience": "기업",
-      "summary": "제조기업 AI 전환(AX) 수준진단과 실증 방향 컨설팅 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206",
-      "source": "기업마당"
-    },
-    {
-      "id": "PBLN_000000000128396",
-      "name": "2027년 중국 상하이 프리미엄 소비재 수출컨소시엄 참여기업 모집",
-      "region": "전국",
-      "agency": "전북특별자치도경제통상진흥원",
-      "category": "수출",
-      "target": "소비재 중소기업",
-      "apply_start": "2026-12-14",
-      "apply_end": "2026-12-27",
-      "always": false,
-      "audience": "기업",
-      "summary": "상하이 판로개척 바이어 발굴, 운송비, 부스·장치비 70%, 통역비 50% 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128396",
-      "source": "기업마당"
-    },
-    {
-      "id": "PBLN_000000000128424",
-      "name": "2027년 일본 도쿄 K-F&B 수출컨소시엄 참여기업 모집",
-      "region": "전국",
-      "agency": "진주바이오산업진흥원",
-      "category": "수출",
-      "target": "식품 관련 중소기업",
-      "apply_start": "2026-12-15",
-      "apply_end": "2026-12-27",
-      "always": false,
-      "audience": "기업",
-      "summary": "FOODEX JAPAN 부스비 70%, 운송비, 통역비 50%와 팝업스토어 운영 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128424",
-      "source": "기업마당"
-    },
-    {
-      "id": "PBLN_000000000128504",
-      "name": "베트남 호치민·하노이 K-뷰티 상담회 수출컨소시엄 참여기업 모집",
-      "region": "전국",
-      "agency": "전북특별자치도경제통상진흥원",
-      "category": "수출",
-      "target": "화장품·헬스케어 중소기업",
-      "apply_start": "2026-12-17",
-      "apply_end": "2026-12-27",
-      "always": false,
-      "audience": "기업",
-      "summary": "베트남 수출상담회 바이어 매칭, 상담장·통역·샘플 운송비 지원",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128504",
-      "source": "기업마당"
-    },
-    {
       "id": "PBLN_000000000128231",
       "name": "2027년 상반기 무역상담회 참가업체 모집",
       "region": "전국",
@@ -362,59 +272,149 @@
       "summary": "창업보육센터 사업자 지정서 발급과 세제혜택·입주기업 사업화 지원",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454",
       "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128330",
+      "name": "튀르키예 이스탄불 자동차부품 전시회 한국관 참가기업 모집",
+      "region": "전국",
+      "agency": "KOTRA",
+      "category": "수출",
+      "target": "자동차부품 관련 기업",
+      "apply_start": "2026-12-09",
+      "apply_end": "2026-12-29",
+      "always": false,
+      "audience": "기업",
+      "summary": "부스임차·장치비 50% 이내, 운송비(1CBM) 100%, 디렉토리 제작비 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128330",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128402",
+      "name": "친환경 HDPE 소형어선 특구사업자 기업지원 프로그램",
+      "region": "전남광주",
+      "agency": "전남테크노파크",
+      "category": "기술",
+      "target": "HDPE 소형어선 특구사업자",
+      "apply_start": "2026-12-14",
+      "apply_end": "2026-12-29",
+      "always": false,
+      "audience": "기업",
+      "summary": "시제품 제작·시험평가·인증과 판로개척을 기업당 최대 6천만원 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128402",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128288",
+      "name": "2027년 신성장 분야 혁신기업 육성 참여기업 모집",
+      "region": "전국",
+      "agency": "중소벤처기업진흥공단",
+      "category": "경영",
+      "target": "성장성 보유 중소기업",
+      "apply_start": "2026-12-07",
+      "apply_end": "2026-12-30",
+      "always": false,
+      "audience": "기업",
+      "summary": "신안보·바이오·기후테크·K소비재 혁신기업에 전문컨설팅과 사업화·금융·수출 연계 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128288",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128348",
+      "name": "IoT가전 개발 및 데이터분석 수요기업 모집",
+      "region": "전국",
+      "agency": "한국전자정보통신산업진흥회",
+      "category": "기술",
+      "target": "IoT가전 개발·보유 기업",
+      "apply_start": "2026-12-10",
+      "apply_end": "2026-12-30",
+      "always": false,
+      "audience": "기업",
+      "summary": "IoT가전 개발·인프라, 빅데이터 분석모델, AI학습데이터 컨설팅 무상 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128348",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128422",
+      "name": "2027년 H-E-B Central Market 유통망 입점 지원",
+      "region": "전국",
+      "agency": "한국농수산식품유통공사",
+      "category": "수출",
+      "target": "프리미엄 K-푸드 수출기업",
+      "apply_start": "2026-12-15",
+      "apply_end": "2026-12-30",
+      "always": false,
+      "audience": "기업",
+      "summary": "북미 H-E-B 바이어 1:1 상담과 현지 유통망 행사 참가 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128422",
+      "source": "기업마당"
+    },
+    {
+      "id": "PBLN_000000000128483",
+      "name": "실감형 인터랙티브 게임 제작지원 및 실증 사업",
+      "region": "부산",
+      "agency": "부산정보산업진흥원",
+      "category": "기술",
+      "target": "부산 소재 게임 중소기업",
+      "apply_start": "2026-12-15",
+      "apply_end": "2026-12-30",
+      "always": false,
+      "audience": "기업",
+      "summary": "AR·XR 체험형 게임 제작·현장 실증에 과제당 최대 1.5억원 지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483",
+      "source": "기업마당"
     }
   ],
   "notice": {
-    "date": "2026-12-24",
-    "total": 8,
+    "date": "2026-12-28",
+    "total": 9,
     "items": [
       {
-        "id": "PBLN_000000000128206",
-        "name": "2026년 AX 수준진단·컨설팅 수요기업 수시 모집",
+        "id": "PBLN_000000000128330",
+        "name": "튀르키예 이스탄불 자동차부품 전시회 한국관 참가기업 모집",
         "audience": "기업",
         "dday": "D-1",
         "status": "접수중",
-        "apply_end": "2026-12-25",
-        "summary": "제조기업 AI 전환(AX) 수준진단과 실증 방향 컨설팅 지원"
+        "apply_end": "2026-12-29",
+        "summary": "부스임차·장치비 50% 이내, 운송비(1CBM) 100%, 디렉토리 제작비 지원"
       },
       {
-        "id": "PBLN_000000000128396",
-        "name": "2027년 중국 상하이 프리미엄 소비재 수출컨소시엄 참여기업 모집",
+        "id": "PBLN_000000000128402",
+        "name": "친환경 HDPE 소형어선 특구사업자 기업지원 프로그램",
         "audience": "기업",
-        "dday": "D-3",
+        "dday": "D-1",
         "status": "접수중",
-        "apply_end": "2026-12-27",
-        "summary": "상하이 판로개척 바이어 발굴, 운송비, 부스·장치비 70%, 통역비 50% 지원"
+        "apply_end": "2026-12-29",
+        "summary": "시제품 제작·시험평가·인증과 판로개척을 기업당 최대 6천만원 지원"
       },
       {
-        "id": "PBLN_000000000128424",
-        "name": "2027년 일본 도쿄 K-F&B 수출컨소시엄 참여기업 모집",
-        "audience": "기업",
-        "dday": "D-3",
+        "id": "PBLN_000000000128490",
+        "name": "노원구 청년가게 2호점·16호점 카페 청년창업자 모집",
+        "audience": "청년",
+        "dday": "D-2",
         "status": "접수중",
-        "apply_end": "2026-12-27",
-        "summary": "FOODEX JAPAN 부스비 70%, 운송비, 통역비 50%와 팝업스토어 운영 지원"
+        "apply_end": "2026-12-30",
+        "summary": "카페장비가 갖춰진 청년가게 입점, 시설 사용료 50% 감면, 간판 설치 50% 지원"
       },
       {
-        "id": "PBLN_000000000128504",
-        "name": "베트남 호치민·하노이 K-뷰티 상담회 수출컨소시엄 참여기업 모집",
+        "id": "PBLN_000000000128288",
+        "name": "2027년 신성장 분야 혁신기업 육성 참여기업 모집",
         "audience": "기업",
-        "dday": "D-3",
+        "dday": "D-2",
         "status": "접수중",
-        "apply_end": "2026-12-27",
-        "summary": "베트남 수출상담회 바이어 매칭, 상담장·통역·샘플 운송비 지원"
+        "apply_end": "2026-12-30",
+        "summary": "신안보·바이오·기후테크·K소비재 혁신기업에 전문컨설팅과 사업화·금융·수출 연계 지원"
       },
       {
-        "id": "PBLN_000000000128231",
-        "name": "2027년 상반기 무역상담회 참가업체 모집",
+        "id": "PBLN_000000000128348",
+        "name": "IoT가전 개발 및 데이터분석 수요기업 모집",
         "audience": "기업",
-        "dday": "D-4",
+        "dday": "D-2",
         "status": "접수중",
-        "apply_end": "2026-12-28",
-        "summary": "해외 바이어 온·오프라인 수출상담회 참가와 숙박비·통역 지원"
+        "apply_end": "2026-12-30",
+        "summary": "IoT가전 개발·인프라, 빅데이터 분석모델, AI학습데이터 컨설팅 무상 지원"
       }
     ],
-    "rest": 3,
-    "link": "https://blog9.josephpark64.com/?utm_source=threads#item-PBLN_000000000128206"
+    "rest": 4,
+    "link": "https://blog9.josephpark64.com/?utm_source=threads#item-PBLN_000000000128330"
   }
 }
